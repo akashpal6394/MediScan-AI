@@ -1,0 +1,9 @@
+node_modules/
+target/
+*.jar
+*.pyc
+__pycache__/
+.env
+mlruns/
+build/
+dist/
